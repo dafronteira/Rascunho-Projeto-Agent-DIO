@@ -4,7 +4,7 @@ Sobre o projeto:
 
 Este projeto faz parte de um desafio da DIO e tem como objetivo adaptar o DIO Agent para que ele possa ajudar em análises de segurança e identificação de vulnerabilidades.
 
-A ideia é tentar fazer com que o agente não apenas encontre possíveis falhas, mas também procure entender a situação antes de sugerir alguma solução. Para isso, foram utilizados arquivos de instruções, conhecimentos e configurações que ajudam a direcionar seu comportamento.
+A ideia é tentar fazer com que o agente não apenas encontre possíveis falhas, mas também procure entender a situação antes de sugerir alguma solução. Para isso, será utilizado arquivos de instruções, conhecimentos e configurações que ajudam a direcionar seu comportamento.
 
 
 Objetivo:
@@ -13,9 +13,11 @@ Criar uma versão do DIO Agent voltada para estudos de cibersegurança, com foco
 
 A proposta é que ele consiga identificar possíveis problemas, explicar os riscos envolvidos e orientar sobre como corrigi-los, sempre considerando o contexto de cada situação.
 
+
 Proposta:
 
 O agente deve seguir algumas etapas durante uma análise:
+
 
 Entender o cenário antes de começar.
 
@@ -44,31 +46,30 @@ persona.md - Orientações para definir como o agente deve se comportar durante 
 
 AGENTS.md - Indicação de quando a nova skill deve ser utilizada pelo agente.
 
-Melhoria escolhida
+
+Melhoria escolhida:
 
 Uma das melhorias que escolhi foi organizar as análises em um formato estruturado e claro.
 
 Assim, sempre que o agente encontrar uma possível vulnerabilidade, deverá apresentar as informações de maneira organizada, incluindo:
 
-Qual é o problema encontrado.
+- Qual é o problema encontrado.
 
-Como ele funciona.
+- Como ele funciona.
 
-Quais são os possíveis impactos.
+- Quais são os possíveis impactos.
 
-Qual é a probabilidade de exploração.
+- Qual é a probabilidade de exploração.
 
-Qual é a gravidade do risco.
+- Qual é a gravidade do risco.
 
-Como o problema pode ser corrigido.
+- Como o problema pode ser corrigido.
 
-Como verificar se a correção funcionou.
+- Como verificar se a correção funcionou.
 
-Acredito que esse formato facilita a compreensão dos resultados e ajuda a comparar diferentes situações.
 
-Como executar
 
-Requisitos
+Como executar e requisitos:
 
 Linux ou outro sistema compatível com o Hermes.
 
@@ -77,6 +78,7 @@ Python, conforme os requisitos do ambiente.
 Hermes instalado e configurado.
 
 Repositório do DIO Agent disponível no computador.
+
 
 Passo a passo:
 
@@ -93,10 +95,6 @@ Executar o comando: hermes
 
 
 Referências:
-
-Repositório oficial do DIO Agent
-
-Documentação do Hermes
 
 MITRE ATT&CK
 
