@@ -1,4 +1,4 @@
-# Rascunho-Projeto-Agent-DIO : — Análise de Vulnerabilidades
+# Rascunho-Projeto-Agent-DIO : Análise de Vulnerabilidades
 
 Sobre o projeto:
 
